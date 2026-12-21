@@ -42,7 +42,7 @@ while True:
         print(f"\nHas elegido la opción {opcion}: ejecutando tarea 4.")
         _listadoDepartamentos = miServicioDepartamentos.todosDepartamentos();
         if(_listadoDepartamentos == None):
-            print(f"El API ha fallado");
+            print(f"El API ha fallado"); 
         else:
             print(f"\nListado de departamentos");
             print(f"------------------------");
